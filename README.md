@@ -52,21 +52,21 @@ My thesis is constant across all of it: **as AI writes more of the world's softw
 ## 📺 Latest videos
 
 <!-- VIDEOS:START -->
+- [Eleven Boxes: What Is Simplicity-First? | Simplicity-First Ep. 1](https://www.youtube.com/watch?v=U68tnK21gLQ) — <sub>Nov 30, 2026</sub>
 - [Entity Framework Extensions in Action: Six Real Jobs on EF Core 10](https://www.youtube.com/watch?v=e4TDDf67W5o) — <sub>Oct 12, 2026</sub>
 - [Welcome to our live show!](https://www.youtube.com/watch?v=fUOs01GO1YM) — <sub>Apr 29, 2026</sub>
 - [Welcome to our live show!](https://www.youtube.com/watch?v=OGI0oRVKoE8) — <sub>Apr 28, 2026</sub>
 - [Welcome to our live show!](https://www.youtube.com/watch?v=uJoTxHfDkKc) — <sub>Apr 24, 2026</sub>
-- [Welcome to our live show!](https://www.youtube.com/watch?v=eHbtER840kA) — <sub>Apr 23, 2026</sub>
 <!-- VIDEOS:END -->
 
 ## ⚡ Recently active repos
 
 <!-- REPOS:START -->
+- [woodruff-dev](https://github.com/cwoodruff/woodruff-dev) — <sub>Dec 1, 2026</sub>
+- [EFCoreDemos](https://github.com/cwoodruff/EFCoreDemos) — ★ 32 — <sub>Dec 1, 2026</sub>
 - [dotnet-claude-workshop-content](https://github.com/cwoodruff/dotnet-claude-workshop-content) — ★ 2 — <sub>Nov 28, 2026</sub>
 - [dotnet-claude-code-kit](https://github.com/cwoodruff/dotnet-claude-code-kit) — ★ 2 — <sub>Nov 27, 2026</sub>
 - [agenticairelations](https://github.com/cwoodruff/agenticairelations) — <sub>Nov 27, 2026</sub>
-- [htmxRazor](https://github.com/cwoodruff/htmxRazor) — htmx Components for ASP.NET Core · ★ 118 — <sub>Nov 27, 2026</sub>
-- [coincraft](https://github.com/cwoodruff/coincraft) — ★ 1 — <sub>Nov 26, 2026</sub>
 <!-- REPOS:END -->
 
 ---
@@ -79,4 +79,4 @@ My thesis is constant across all of it: **as AI writes more of the world's softw
 
 📬 [chris@woodruff.dev](mailto:chris@woodruff.dev) · 📰 [Subscribe to the newsletter](https://simplicityfirstphilosophy.substack.com) · 🥃 Bourbon enthusiast, West Michigan
 
-<sub>This README updates itself daily via [GitHub Actions](.github/workflows/update-profile.yml) — last updated: <!-- STAMP:START -->Nov 29, 2026 11:18 UTC<!-- STAMP:END --></sub>
+<sub>This README updates itself daily via [GitHub Actions](.github/workflows/update-profile.yml) — last updated: <!-- STAMP:START -->Dec 01, 2026 11:24 UTC<!-- STAMP:END --></sub>
