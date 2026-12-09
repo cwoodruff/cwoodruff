@@ -40,11 +40,11 @@ My thesis is constant across all of it: **as AI writes more of the world's softw
 ## 📰 Latest from the newsletter
 
 <!-- NEWSLETTER:START -->
+- [The Bill Nobody Sends: The Architecture Tax](https://simplicityfirstphilosophy.substack.com/p/the-bill-nobody-sends-the-architecture) — <sub>Dec 4, 2026</sub>
+- [Eleven Boxes: What Is Simplicity-First?](https://simplicityfirstphilosophy.substack.com/p/eleven-boxes-what-is-simplicity-first) — <sub>Nov 30, 2026</sub>
 - [Code Review Is the Bottleneck. That's the Good News.](https://simplicityfirstphilosophy.substack.com/p/code-review-is-the-bottleneck-thats) — <sub>Nov 20, 2026</sub>
 - [AI Is Writing Code Faster Than We Can Read It](https://simplicityfirstphilosophy.substack.com/p/ai-is-writing-code-faster-than-we) — <sub>Nov 19, 2026</sub>
 - [The Worst System I Ever Built Turned Into a Book](https://simplicityfirstphilosophy.substack.com/p/the-worst-system-i-ever-built-turned) — <sub>Nov 3, 2026</sub>
-- [Get the Degree. Write the Code](https://simplicityfirstphilosophy.substack.com/p/get-the-degree-write-the-code) — <sub>Oct 29, 2026</sub>
-- [The Startup Architecture Trap: You Are Paying for Scale in the Only Currency You Cannot Replace](https://simplicityfirstphilosophy.substack.com/p/the-startup-architecture-trap-you) — <sub>Oct 21, 2026</sub>
 <!-- NEWSLETTER:END -->
 
 <sub>[Subscribe →](https://simplicityfirstphilosophy.substack.com/subscribe)</sub>
@@ -62,11 +62,11 @@ My thesis is constant across all of it: **as AI writes more of the world's softw
 ## ⚡ Recently active repos
 
 <!-- REPOS:START -->
+- [dotnet-claude-workshop-content](https://github.com/cwoodruff/dotnet-claude-workshop-content) — ★ 2 — <sub>Dec 8, 2026</sub>
 - [markcraft](https://github.com/cwoodruff/markcraft) — ★ 2 — <sub>Dec 8, 2026</sub>
 - [woodruff-dev](https://github.com/cwoodruff/woodruff-dev) — <sub>Dec 7, 2026</sub>
 - [agenticairelations](https://github.com/cwoodruff/agenticairelations) — <sub>Dec 6, 2026</sub>
 - [rust-api-modular-monolithic](https://github.com/cwoodruff/rust-api-modular-monolithic) — ★ 1 — <sub>Dec 6, 2026</sub>
-- [simplicity-first-dev](https://github.com/cwoodruff/simplicity-first-dev) — ★ 3 — <sub>Dec 4, 2026</sub>
 <!-- REPOS:END -->
 
 ---
@@ -79,4 +79,4 @@ My thesis is constant across all of it: **as AI writes more of the world's softw
 
 📬 [chris@woodruff.dev](mailto:chris@woodruff.dev) · 📰 [Subscribe to the newsletter](https://simplicityfirstphilosophy.substack.com) · 🥃 Bourbon enthusiast, West Michigan
 
-<sub>This README updates itself daily via [GitHub Actions](.github/workflows/update-profile.yml) — last updated: <!-- STAMP:START -->Dec 08, 2026 11:18 UTC<!-- STAMP:END --></sub>
+<sub>This README updates itself daily via [GitHub Actions](.github/workflows/update-profile.yml) — last updated: <!-- STAMP:START -->Dec 09, 2026 11:22 UTC<!-- STAMP:END --></sub>
