@@ -52,21 +52,21 @@ My thesis is constant across all of it: **as AI writes more of the world's softw
 ## 📺 Latest videos
 
 <!-- VIDEOS:START -->
+- [Nobody to Call: The 2 AM Test | Simplicity-First Ep. 3](https://www.youtube.com/watch?v=ecO55YZfSdo) — <sub>Dec 19, 2026</sub>
+- [The Bill Nobody Sends: The Architecture Tax | Simplicity-First Ep. 2](https://www.youtube.com/watch?v=6erf544oR2Q) — <sub>Dec 19, 2026</sub>
 - [Eleven Boxes: What Is Simplicity-First? | Simplicity-First Ep. 1](https://www.youtube.com/watch?v=U68tnK21gLQ) — <sub>Nov 30, 2026</sub>
 - [Entity Framework Extensions in Action: Six Real Jobs on EF Core 10](https://www.youtube.com/watch?v=e4TDDf67W5o) — <sub>Oct 12, 2026</sub>
 - [Welcome to our live show!](https://www.youtube.com/watch?v=fUOs01GO1YM) — <sub>Apr 29, 2026</sub>
-- [Welcome to our live show!](https://www.youtube.com/watch?v=OGI0oRVKoE8) — <sub>Apr 28, 2026</sub>
-- [Welcome to our live show!](https://www.youtube.com/watch?v=uJoTxHfDkKc) — <sub>Apr 24, 2026</sub>
 <!-- VIDEOS:END -->
 
 ## ⚡ Recently active repos
 
 <!-- REPOS:START -->
-- [squad-workbench](https://github.com/cwoodruff/squad-workbench) — <sub>Dec 18, 2026</sub>
+- [morespeakers-com](https://github.com/cwoodruff/morespeakers-com) — ★ 6 — <sub>Dec 20, 2026</sub>
+- [squad-workbench](https://github.com/cwoodruff/squad-workbench) — <sub>Dec 20, 2026</sub>
 - [ai-bookforge](https://github.com/cwoodruff/ai-bookforge) — <sub>Dec 16, 2026</sub>
 - [markcraft](https://github.com/cwoodruff/markcraft) — ★ 5 — <sub>Dec 16, 2026</sub>
 - [dotnet-claude-workshop-content](https://github.com/cwoodruff/dotnet-claude-workshop-content) — ★ 2 — <sub>Dec 10, 2026</sub>
-- [woodruff-dev](https://github.com/cwoodruff/woodruff-dev) — <sub>Dec 7, 2026</sub>
 <!-- REPOS:END -->
 
 ---
@@ -79,4 +79,4 @@ My thesis is constant across all of it: **as AI writes more of the world's softw
 
 📬 [chris@woodruff.dev](mailto:chris@woodruff.dev) · 📰 [Subscribe to the newsletter](https://simplicityfirstphilosophy.substack.com) · 🥃 Bourbon enthusiast, West Michigan
 
-<sub>This README updates itself daily via [GitHub Actions](.github/workflows/update-profile.yml) — last updated: <!-- STAMP:START -->Dec 19, 2026 11:18 UTC<!-- STAMP:END --></sub>
+<sub>This README updates itself daily via [GitHub Actions](.github/workflows/update-profile.yml) — last updated: <!-- STAMP:START -->Dec 20, 2026 11:18 UTC<!-- STAMP:END --></sub>
