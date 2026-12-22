@@ -62,11 +62,11 @@ My thesis is constant across all of it: **as AI writes more of the world's softw
 ## ⚡ Recently active repos
 
 <!-- REPOS:START -->
+- [morespeakers-com](https://github.com/cwoodruff/morespeakers-com) — ★ 6 — <sub>Dec 22, 2026</sub>
+- [woodruff-dev](https://github.com/cwoodruff/woodruff-dev) — <sub>Dec 21, 2026</sub>
 - [squad-workbench](https://github.com/cwoodruff/squad-workbench) — <sub>Dec 21, 2026</sub>
-- [morespeakers-com](https://github.com/cwoodruff/morespeakers-com) — ★ 6 — <sub>Dec 20, 2026</sub>
 - [ai-bookforge](https://github.com/cwoodruff/ai-bookforge) — <sub>Dec 16, 2026</sub>
 - [markcraft](https://github.com/cwoodruff/markcraft) — ★ 5 — <sub>Dec 16, 2026</sub>
-- [dotnet-claude-workshop-content](https://github.com/cwoodruff/dotnet-claude-workshop-content) — ★ 2 — <sub>Dec 10, 2026</sub>
 <!-- REPOS:END -->
 
 ---
@@ -79,4 +79,4 @@ My thesis is constant across all of it: **as AI writes more of the world's softw
 
 📬 [chris@woodruff.dev](mailto:chris@woodruff.dev) · 📰 [Subscribe to the newsletter](https://simplicityfirstphilosophy.substack.com) · 🥃 Bourbon enthusiast, West Michigan
 
-<sub>This README updates itself daily via [GitHub Actions](.github/workflows/update-profile.yml) — last updated: <!-- STAMP:START -->Dec 21, 2026 11:18 UTC<!-- STAMP:END --></sub>
+<sub>This README updates itself daily via [GitHub Actions](.github/workflows/update-profile.yml) — last updated: <!-- STAMP:START -->Dec 22, 2026 11:18 UTC<!-- STAMP:END --></sub>
