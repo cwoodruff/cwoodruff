@@ -62,7 +62,7 @@ My thesis is constant across all of it: **as AI writes more of the world's softw
 ## ⚡ Recently active repos
 
 <!-- REPOS:START -->
-- [Foreman](https://github.com/cwoodruff/Foreman) — Software Factory Control Room — <sub>Dec 23, 2026</sub>
+- [Foreman](https://github.com/cwoodruff/Foreman) — Software Factory Control Room · ★ 1 — <sub>Dec 23, 2026</sub>
 - [morespeakers-com](https://github.com/cwoodruff/morespeakers-com) — ★ 6 — <sub>Dec 22, 2026</sub>
 - [woodruff-dev](https://github.com/cwoodruff/woodruff-dev) — <sub>Dec 21, 2026</sub>
 - [squad-workbench](https://github.com/cwoodruff/squad-workbench) — <sub>Dec 21, 2026</sub>
@@ -79,4 +79,4 @@ My thesis is constant across all of it: **as AI writes more of the world's softw
 
 📬 [chris@woodruff.dev](mailto:chris@woodruff.dev) · 📰 [Subscribe to the newsletter](https://simplicityfirstphilosophy.substack.com) · 🥃 Bourbon enthusiast, West Michigan
 
-<sub>This README updates itself daily via [GitHub Actions](.github/workflows/update-profile.yml) — last updated: <!-- STAMP:START -->Dec 23, 2026 11:18 UTC<!-- STAMP:END --></sub>
+<sub>This README updates itself daily via [GitHub Actions](.github/workflows/update-profile.yml) — last updated: <!-- STAMP:START -->Dec 26, 2026 11:18 UTC<!-- STAMP:END --></sub>
