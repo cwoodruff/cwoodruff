@@ -40,11 +40,11 @@ My thesis is constant across all of it: **as AI writes more of the world's softw
 ## 📰 Latest from the newsletter
 
 <!-- NEWSLETTER:START -->
+- [Where the Architect Went: The Incentive Gap](https://simplicityfirstphilosophy.substack.com/p/where-the-architect-went-the-incentive) — <sub>Dec 29, 2026</sub>
 - [Nobody to Call: The 2 AM Test](https://simplicityfirstphilosophy.substack.com/p/nobody-to-call-the-2-am-test) — <sub>Dec 15, 2026</sub>
 - [The Bill Nobody Sends: The Architecture Tax](https://simplicityfirstphilosophy.substack.com/p/the-bill-nobody-sends-the-architecture) — <sub>Dec 4, 2026</sub>
 - [Eleven Boxes: What Is Simplicity-First?](https://simplicityfirstphilosophy.substack.com/p/eleven-boxes-what-is-simplicity-first) — <sub>Nov 30, 2026</sub>
 - [Code Review Is the Bottleneck. That's the Good News.](https://simplicityfirstphilosophy.substack.com/p/code-review-is-the-bottleneck-thats) — <sub>Nov 20, 2026</sub>
-- [AI Is Writing Code Faster Than We Can Read It](https://simplicityfirstphilosophy.substack.com/p/ai-is-writing-code-faster-than-we) — <sub>Nov 19, 2026</sub>
 <!-- NEWSLETTER:END -->
 
 <sub>[Subscribe →](https://simplicityfirstphilosophy.substack.com/subscribe)</sub>
@@ -62,7 +62,7 @@ My thesis is constant across all of it: **as AI writes more of the world's softw
 ## ⚡ Recently active repos
 
 <!-- REPOS:START -->
-- [markcraft](https://github.com/cwoodruff/markcraft) — ★ 6 — <sub>Dec 29, 2026</sub>
+- [markcraft](https://github.com/cwoodruff/markcraft) — ★ 6 — <sub>Dec 30, 2026</sub>
 - [dotnet-archunitnet-examples](https://github.com/cwoodruff/dotnet-archunitnet-examples) — <sub>Dec 26, 2026</sub>
 - [book-network-programming-csharp](https://github.com/cwoodruff/book-network-programming-csharp) — ★ 68 — <sub>Dec 26, 2026</sub>
 - [Foreman](https://github.com/cwoodruff/Foreman) — Software Factory Control Room · ★ 1 — <sub>Dec 23, 2026</sub>
@@ -79,4 +79,4 @@ My thesis is constant across all of it: **as AI writes more of the world's softw
 
 📬 [chris@woodruff.dev](mailto:chris@woodruff.dev) · 📰 [Subscribe to the newsletter](https://simplicityfirstphilosophy.substack.com) · 🥃 Bourbon enthusiast, West Michigan
 
-<sub>This README updates itself daily via [GitHub Actions](.github/workflows/update-profile.yml) — last updated: <!-- STAMP:START -->Dec 29, 2026 11:18 UTC<!-- STAMP:END --></sub>
+<sub>This README updates itself daily via [GitHub Actions](.github/workflows/update-profile.yml) — last updated: <!-- STAMP:START -->Dec 30, 2026 11:18 UTC<!-- STAMP:END --></sub>
