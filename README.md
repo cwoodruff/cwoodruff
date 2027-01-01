@@ -62,11 +62,11 @@ My thesis is constant across all of it: **as AI writes more of the world's softw
 ## ⚡ Recently active repos
 
 <!-- REPOS:START -->
+- [woodruff-dev](https://github.com/cwoodruff/woodruff-dev) — <sub>Dec 31, 2026</sub>
 - [dotnet-archunitnet-examples](https://github.com/cwoodruff/dotnet-archunitnet-examples) — <sub>Dec 30, 2026</sub>
 - [aspnet-minimal-api-workshop](https://github.com/cwoodruff/aspnet-minimal-api-workshop) — Building Secure and Scalable Minimal APIs with ASP.NET Core in .NET 11 — <sub>Dec 30, 2026</sub>
 - [markcraft](https://github.com/cwoodruff/markcraft) — ★ 6 — <sub>Dec 30, 2026</sub>
 - [book-network-programming-csharp](https://github.com/cwoodruff/book-network-programming-csharp) — ★ 68 — <sub>Dec 26, 2026</sub>
-- [Foreman](https://github.com/cwoodruff/Foreman) — Software Factory Control Room · ★ 1 — <sub>Dec 23, 2026</sub>
 <!-- REPOS:END -->
 
 ---
@@ -79,4 +79,4 @@ My thesis is constant across all of it: **as AI writes more of the world's softw
 
 📬 [chris@woodruff.dev](mailto:chris@woodruff.dev) · 📰 [Subscribe to the newsletter](https://simplicityfirstphilosophy.substack.com) · 🥃 Bourbon enthusiast, West Michigan
 
-<sub>This README updates itself daily via [GitHub Actions](.github/workflows/update-profile.yml) — last updated: <!-- STAMP:START -->Dec 31, 2026 11:18 UTC<!-- STAMP:END --></sub>
+<sub>This README updates itself daily via [GitHub Actions](.github/workflows/update-profile.yml) — last updated: <!-- STAMP:START -->Jan 01, 2027 11:18 UTC<!-- STAMP:END --></sub>
